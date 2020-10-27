@@ -1,5 +1,9 @@
 **# Green Mean Machine**
 
+## Company Name
+
+Green Mean Machine
+
 ## Long Term Vision Statement: 
 
 
