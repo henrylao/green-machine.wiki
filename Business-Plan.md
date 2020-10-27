@@ -1,4 +1,4 @@
-Company Name: Green Mean Machine
+# Green Mean Machine
 
 Long Term Vision Statement: 
 We want to go and make the planet cleaner and safer by providing solar cars for people in order to reduce pollution 
