@@ -1,3 +1,1 @@
-## Group 3 Biographies
-
-Megan Jen is a registered student at CSU East Bay who is currently pursuing a degree from the Computer Science program. She has taken several Computer Science courses back in high school such as Principles of Engineering and Web Design, and she plans to have a career as a software engineer. She likes to read books, listen to a variety of music which includes techno music and rap, and play video games in her spare time. 
+//Bio Pics Here
