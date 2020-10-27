@@ -1,6 +1,8 @@
 # Green Mean Machine
 
 Long Term Vision Statement: 
+
+
 We want to go and make the planet cleaner and safer by providing solar cars for people in order to reduce pollution 
 This started when we were discussing whether we want to start up a company based on video games or on solar cars. After a brief discussion, we decided it was best to do solar cars because we wanted to help our environment
 Our purpose is to go and create and produce solar cars that will be available for the public in order to reduce the amount of pollution in our environment 
