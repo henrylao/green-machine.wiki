@@ -18,7 +18,7 @@ The only impact environmentally from the car itself will be the battery. In a st
 
 https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle#:~:text=typical%20passenger%20vehicle%3F-,A%20typical%20passenger%20vehicle%20emits%20about%204.6%20metric%20tons%20of,8%2C887%20grams%20of%20CO2.
 
-##External Opportunities That Exist: 
+## External Opportunities That Exist: 
 
 
 This includes working with providers to secure influential information and distribution, and capitalizing on the ownership of a fast network in the company. There will also be growing market demands with more products with several options which could minimize weaknesses and dissatisfaction from the consumers.
