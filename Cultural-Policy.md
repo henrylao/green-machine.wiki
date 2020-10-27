@@ -1,4 +1,4 @@
-**# Core Values:**
+# **Core Values:**
 ## SUSTAINABILITY:
 We have a long-term goal of CO2 reduction. Green Tech has set a target for 2050 of reducing new car CO2 emissions by 90%, compared to year 2000 levels. Green Machine is committed achieving this mid-term goal
 ## RESPONSIBILITY:
@@ -12,7 +12,7 @@ We trust and rely on each other. This is essential if we are to act swiftly and 
 ## OPENNESS:
 We are excited by change and open to new opportunities. We learn from our mistakes.
 
-**# Motivation:**
+# **Motivation:**
 ## DIVERSITY
 Diversity is the engine of our success – today and in the future – because a diverse workforce is an important force for innovation.
 {insert company} relies on a diverse workforce to enhance the company’s performance capabilities and innovation and secure its competitiveness.
@@ -26,7 +26,7 @@ In order to benefit from the strengths and experience of employees of different 
 // insert content
 
 
-**# Summary**
+# **Summary**
 ## DIVERSITY
 ## FLEXIBILITY
 ## INNOVATIVE
