@@ -1,6 +1,6 @@
 Ethics Policy Core Values 
 
-# Safe Work Environment: 
+#### Safe Work Environment: 
 Here at The Green Machine Motors Company, we strive to create a work environment that is safe and welcoming. We value our employees and make that known. Our workers' health is our top priority, and we realize that they are our biggest asset to the company. Any form of sexual harassment will be swiftly corrected. Our employees are required to go through harassment training upon hire. 
 Equality: 
 The Green Machine Company is an equal opportunity employer. We pride ourselves on the diversity of our company. This company has a zero-tolerance policy for any discrimination made in the workplace. Our employees undergo diversity training upon hire, and we expect them to uphold this standard set throughout their career with us. 
