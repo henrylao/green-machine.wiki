@@ -14,3 +14,5 @@ As a green company with a mission to help the environment, we take our recycling
 
 ## Hands-on Approach:
 We are a company that depends on learning from its mistakes. All departments work directly with each other to learn from past mistakes to create a safer, more efficient work environment. 
+
+**Board Members**
