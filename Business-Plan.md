@@ -24,9 +24,7 @@ Megan Jen is a registered student at CSU East Bay who is currently pursuing a de
 
 Dallas Hall is a registered student at CSU East Bay who is currently pursuing his bachelor’s degree in Computer Science. He has served active duty in the United States Coast Guard flying search and rescue for 5 years since he was unsure of what he wanted to study in college. He found passion in Computer Science when his brother, a Computer Science PhD student at the University of Oregon, began to teach him basic programming. In his spare time he likes to play guitar and video games and plans to use this degree combined with his A&P plant certification to work in advancing aerospace technologies. 
 
-Henry C. Lao currently serves as the Project Manager and is the Lead of Ethics Policy for Project Green Machine. Mr. Lao handles project work sequencing, manages project status, and provides insurance of on-time project deliverables. Henry is a 3rd year student studying Computer Science and Statistics at California State University East Bay(CSUEB) with the primary interest of solving complex problems using Machine Learning. Java, Python and C++ are the primary languages that constitute his programming background. He is an active participant in CSUEB's Data Science Club's commitment to developing data skills, demystifying topics as well as tools to provide a platform for learning Data Science. He 
-
-
+Henry C. Lao currently serves as the Project Manager and is the Lead of Ethics Policy for Project Green Machine. Mr. Lao handles project work sequencing, manages project status, and provides insurance of on-time project deliverables. Henry is a 3rd year student studying Computer Science and Statistics at California State University East Bay(CSUEB) with the primary interest of solving complex problems using Machine Learning. Java, Python and C++ are the primary languages that constitute his programming background. He is an active participant in CSUEB's Data Science Club's commitment to developing data skills, demystifying topics as well as tools to provide a platform for learning Data Science.  
 
 Strategy: need at least 3-5 OKRs 
 
