@@ -4,4 +4,5 @@ Dallas Hall is a registered student at CSU East Bay who is currently pursuing hi
 
 ![alt text](https://i.ibb.co/YRX1dD0/Germany-croppppedd.jpg)
 
-Megan Jen is a registered student at CSU East Bay who is currently pursuing a degree from the Computer Science program. She has taken several Computer Science courses back in her high school such as Principles of Engineering and Web Design, and she plans to have a career as a software engineer. She likes to read books, listen to a variety of music which includes techno music and rap, and play video games in her spare time. 
+## Megen Jen 
+Megan Jen is a registered student at CSU East Bay who is currently pursuing a degree from the Computer Science program. She has taken several Computer Science courses back in her high schools such as Principles of Engineering and Web Design, and she plans to have a career as a software engineer. She likes to read books, listen to a variety of music which includes techno music and rap, and play video games in her spare time. 
