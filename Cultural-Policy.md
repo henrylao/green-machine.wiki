@@ -1,7 +1,7 @@
 **Core Values:**
-SUSTAINABILITY:
+*SUSTAINABILITY:
 We have a long-term goal of CO2 reduction. Green Tech has set a target for 2050 of reducing new car CO2 emissions by 90%, compared to year 2000 levels. Green Machine is committed achieving this mid-term goal
-RESPONSIBILITY:
+>RESPONSIBILITY:
 We make consistent decisions and commit to them personally. This allows us to work freely and more effectively.
 APPRECIATION:
 We reflect on our actions, respect each other, offer clear feedback and celebrate success.
