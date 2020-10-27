@@ -23,7 +23,9 @@ https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-veh
 
 This includes working with providers to secure influential information and distribution, and capitalizing on the ownership of a fast network in the company. There will also be growing market demands with more products with several options which could minimize weaknesses and dissatisfaction from the consumers.
 
-Teams: 
+## Teams: 
+
+
 
 Sean Cruz is a transfer student at CSU East Bay who transferred from College Of San Mateo at the end of Spring 2020. He is currently pursuing a degree in Computer Science. He loves to listen to a variety of music which includes old school and underground hip-hop, trance, techno, house and synthwave) and also loves to play video games in his spare time. From July 2017 to September 2018, he has worked at Century 12 theatres as a concessionist and usher. He plans to have a career as a game programmer.
 
@@ -33,7 +35,7 @@ Dallas Hall is a registered student at CSU East Bay who is currently pursuing hi
 
 Henry C. Lao currently serves as the Project Manager and is the Lead of Ethics Policy for Project Green Machine. Mr. Lao handles project work sequencing, manages project status, and provides insurance of on-time project deliverables. Henry is a 3rd year student studying Computer Science and Statistics at California State University East Bay(CSUEB) with the primary interest of solving complex problems using Machine Learning. Java, Python and C++ are the primary languages that constitute his programming background. He is an active participant in CSUEB's Data Science Club's commitment to developing data skills, demystifying topics as well as tools to provide a platform for learning Data Science.  
 
-Strategy: need at least 3-5 OKRs 
+## Strategy: need at least 3-5 OKRs 
 
 Objectives: 
 -To increase recognition for the common good.
@@ -49,4 +51,7 @@ Key results:
 -Plan out at least 5 innovation designs.
 -Receive 25 reviews from customers after experimentation.
 
-Slogan: Bleed Green All Day!
+## Slogan: 
+
+
+Bleed Green All Day!
