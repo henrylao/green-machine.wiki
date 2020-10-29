@@ -23,12 +23,7 @@ https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-veh
 ## External Opportunities That Exist: 
 
 
-This includes working with providers to secure influential information and distribution, and capitalizing on the ownership of a fast network in the company. There will also be growing market demands with more products with several options which could minimize weaknesses and dissatisfaction from the consumers.
-
-## Teams: 
-
- 
-Henry C. Lao currently serves as the Project Manager and is the Lead of Ethics Policy for Project Green Machine. Mr. Lao handles project work sequencing, manages project status, and provides insurance of on-time project deliverables. Henry is a 3rd year student studying Computer Science and Statistics at California State University East Bay(CSUEB) with the primary interest of solving complex problems using Machine Learning. Java, Python and C++ are the primary languages that constitute his programming background. He is an active participant in CSUEB's Data Science Club's commitment to developing data skills, demystifying topics as well as tools to provide a platform for learning Data Science.  
+This includes working with providers to secure influential information and distribution, and capitalizing on the ownership of a fast network in the company. There will also be growing market demands with more products with several options which could minimize weaknesses and dissatisfaction from the consumers. 
 
 ## Strategy: need at least 3-5 OKRs 
 
