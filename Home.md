@@ -8,9 +8,7 @@ Dallas Hall is a registered student at CSU East Bay who is currently pursuing hi
 
 Henry Lao currently serves as the Project Manager and is the Lead of Ethics Policy for Project Green Machine. Mr. Lao handles project work sequencing, manages project status, and provides insurance of on-time project deliverables. Henry is a 3rd year student studying Computer Science and Statistics at California State University East Bay(CSUEB) with the primary interest of solving complex problems using Machine Learning. Java, Python and C++ are the primary languages that constitute his programming background. He is an active participant in CSUEB's Data Science Club's commitment to developing data skills, demystifying topics as well as tools to provide a platform for learning Data Science.
 
-![alt text][henry_ref]
-
-[henry_ref]: https://github.com/henrylao/green-machine/tree/master/business_plan/bioPics/henry.jpg
+![alt text]( https://github.com/henrylao/green-machine/tree/master/business_plan/bioPics/henry.jpg)
 
 ## Megen Jen 
 Megan Jen is a registered student at CSU East Bay who is currently pursuing a degree from the Computer Science program. She has taken several Computer Science courses back in her high schools such as Principles of Engineering and Web Design, and she plans to have a career as a software engineer. She likes to read books, listen to a variety of music which includes techno music and rap, and play video games in her spare time. 
