@@ -41,7 +41,5 @@ Key results:
 -Plan out at least 5 innovation designs.
 -Receive 25 reviews from customers after experimentation.
 
-## Slogan: 
+## Slogan: Bleed Green All Day!
 
-
-Bleed Green All Day!
