@@ -17,6 +17,6 @@ Megan Jen is a registered student at CSU East Bay who is currently pursuing a de
 
 ## Sean Cruz
 
-Sean Cruz is a transfer student at CSU East Bay who transferred from College Of San Mateo at the end of Spring 2020. He is currently pursuing a degree in Computer Science. He loves to listen to a variety of music which includes old school and underground hip-hop, trance, techno, house and synthwave) and also loves to play video games in his spare time. From July 2017 to September 2018, he has worked at Century 12 Theatre as a concessionist and an usher. He plans to have a career as a game programmer.
+Sean Cruz is a transfer student at CSU East Bay who transferred from College Of San Mateo at the end of Spring 2020. He is currently pursuing a degree in Computer Science. He loves to listen to a variety of music which includes old school and underground hip-hop, trance, techno, house and synthwave and also loves to play video games in his spare time. From July 2017 to September 2018, he has worked at Century 12 Theatre as a concessionist and an usher. He plans to have a career as a game programmer.
 
 ![alt text](https://github.com/henrylao/green-machine/blob/master/business_plan/bioPics/sean_fmt.jpg)
