@@ -1,1 +1,3 @@
-// insert exp & prio stuff here
+Our experiment will involve planning out the innovation in several different car designs, then having a volunteer check on the vehicle’s interior and exterior design, and drive it outside under the sun or having a solar-powered battery inserted. If the volunteer is satisfied with a design, we would let the client use it for a period of time and measure our success in promoting our product designs and its function through surveys and data reports.
+Our hypothesis would be that customers would enjoy our designs since we put in external features with easier usage for the car to make it more effective to lessen pollution.
+To prioritize the features of the product, we would like to test our first experiment with the vehicle with a client outside the Green Mean Machine company, since it would be effective to work with people outside the company to receive feedback and reviews on the innovation, and/or even criticism to improve it.
