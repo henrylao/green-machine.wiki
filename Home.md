@@ -13,8 +13,10 @@ Henry Lao currently serves as the Project Manager and is the Lead of Ethics Poli
 ## Megen Jen 
 Megan Jen is a registered student at CSU East Bay who is currently pursuing a degree from the Computer Science program. She has taken several Computer Science courses back in her high schools such as Principles of Engineering and Web Design, and she plans to have a career as a software engineer. She likes to read books, listen to a variety of music which includes techno music and rap, and play video games in her spare time. 
 
+![alt text](https://github.com/henrylao/green-machine/tree/master/business_plan/bioPics/megan.PNG)
+
 ## Sean Cruz
 
 Sean Cruz is a transfer student at CSU East Bay who transferred from College Of San Mateo at the end of Spring 2020. He is currently pursuing a degree in Computer Science. He loves to listen to a variety of music which includes old school and underground hip-hop, trance, techno, house and synthwave) and also loves to play video games in his spare time. From July 2017 to September 2018, he has worked at Century 12 theatres as a concessionist and usher. He plans to have a career as a game programmer.
 
-![alt text](https://docs.google.com/document/d/1u7g-SAciyrmEmCo2QCp-QGBGhugpl_AJxA2aoEmmHbg/edit)
+![alt text](https://github.com/henrylao/green-machine/tree/master/business_plan/bioPics/sean.jpg)
