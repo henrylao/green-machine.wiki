@@ -19,11 +19,12 @@ Diversity is the engine of our success – today and in the future – because a
 #### FLEXIBILITY
 In order to benefit from the strengths and experience of employees of different ages, we have extensive programmes for flexible and mobile working.
 #### INNOVATIVE
-// insert content
+Innovation gets our company to contribute to the support of the global economy and the environment by constantly creating various ideas and plans.
 #### AGILE
-// insert content
+{insert company} immediately responds to a sign of effects in the environment by making plans on how to reduce incoming negative effects.
 #### COMMUNITY
-// insert content
+{insert company} works as a community, using each members’ motivations to make the future of the planet brighter together.
+
 
 
 ## **Summary**
