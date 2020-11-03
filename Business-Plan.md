@@ -15,7 +15,7 @@ Promote the use of clean green energy while simultaneously reducing the carbon f
 This idea came from family. As a child my parents traveled across the country for work and constantly discussed ways to make their trips more efficient. The idea of a car charged through centripetal force was born. I began to think as I got older, that this in theory could be a great idea yet what will keep the car charged over time when not in use. Surely centripetal force can not be the only means for powering a vehicle. Thus, we decided to incorporate Solar energy. With the latest innovations in solar all our power needs can be supplied directly from the Planet either through friction or from the sun. This would make our car completely green. 
 Questions in regards to vision statement:
 
-1. What is the impact environmentally of this vehicle?  
+What is the impact environmentally of this vehicle?  
 The only impact environmentally from the car itself will be the battery. In a study released by the EPA “A typical passenger vehicle emits about 4.6 metric tons of carbon dioxide per year. This assumes the average gasoline vehicle on the road today has a fuel economy of about 22.0 miles per gallon and drives around 11,500 miles per year.” Since our vehicle is gasless we would see a large decline in carbon emissions released into the air reducing the effects of climate change and increasing air quality. 
 
 https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle#:~:text=typical%20passenger%20vehicle%3F-,A%20typical%20passenger%20vehicle%20emits%20about%204.6%20metric%20tons%20of,8%2C887%20grams%20of%20CO2.
