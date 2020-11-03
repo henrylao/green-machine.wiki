@@ -16,6 +16,7 @@ This idea came from family. As a child my parents traveled across the country fo
 Questions in regards to vision statement:
 
 What is the impact environmentally of this vehicle?  
+
 The only impact environmentally from the car itself will be the battery. In a study released by the EPA “A typical passenger vehicle emits about 4.6 metric tons of carbon dioxide per year. This assumes the average gasoline vehicle on the road today has a fuel economy of about 22.0 miles per gallon and drives around 11,500 miles per year.” Since our vehicle is gasless we would see a large decline in carbon emissions released into the air reducing the effects of climate change and increasing air quality. 
 
 https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle#:~:text=typical%20passenger%20vehicle%3F-,A%20typical%20passenger%20vehicle%20emits%20about%204.6%20metric%20tons%20of,8%2C887%20grams%20of%20CO2.
