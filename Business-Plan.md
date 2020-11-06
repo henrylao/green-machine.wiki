@@ -1,4 +1,4 @@
-# Company Name: Green Mean Machine
+# Green Mean Machine Electrical Motor Company 
 
 ## Long Term Vision Statement: 
 
