@@ -38,18 +38,18 @@ This includes working with providers to secure influential information and distr
 ## Strategy: need at least 3-5 OKRs 
 
 Objectives: 
--To increase recognition for the common good.
--To contribute to innovation for the environmental industry with features for each product designed.
--To prove that our innovation could help the planet earth's environment and reduce pollution and the effects of climate change.
--To contribute to the well-being and physical lives of people using the special features of the innovated products.
+* To increase recognition for the common good.
+* To contribute to innovation for the environmental industry with features for each product designed.
+* To prove that our innovation could help the planet earth's environment and reduce pollution and the effects of climate change.
+* To contribute to the well-being and physical lives of people using the special features of the innovated products.
 
 
 Key results: 
--Interview 30 customers per month and get feedback.
--Invite 40 customers to experiment with innovation.
--Plan out 10 experimentation methods.
--Plan out at least 5 innovation designs.
--Receive 25 reviews from customers after experimentation.
+* Interview 30 customers per month and get feedback.
+* Invite 40 customers to experiment with innovation.
+* Plan out 10 experimentation methods.
+* Plan out at least 5 innovation designs.
+* Receive 25 reviews from customers after experimentation.
 
 
 
