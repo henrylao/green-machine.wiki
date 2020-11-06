@@ -1,4 +1,5 @@
 # Green Mean Machine Motor Company 
+*#Readytogoanytimeanywhere*
 
 # Long Term Vision Statement: 
 
@@ -50,5 +51,5 @@ Key results:
 -Plan out at least 5 innovation designs.
 -Receive 25 reviews from customers after experimentation.
 
-*## Slogan: Bleed Green All Day!*
+
 
