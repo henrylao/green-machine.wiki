@@ -21,6 +21,10 @@ This idea came from family. As a child my parents traveled across the country fo
 
 The only impact environmentally from the car itself will be the battery. In a study released by the EPA “A typical passenger vehicle emits about 4.6 metric tons of carbon dioxide per year. This assumes the average gasoline vehicle on the road today has a fuel economy of about 22.0 miles per gallon and drives around 11,500 miles per year.” Since our vehicle is gasless we would see a large decline in carbon emissions released into the air reducing the effects of climate change and increasing air quality. 
 
+## How does the Green Machine plan on dealing with its competitors such as Tesla? 
+
+The Green Machine Motor Company plans to first and foremost patent its revolutionary solar panel design. Once we have this new technology patented, our company will be leading in the distance to charge ratio, making it the most environmentally friendly car. 
+
 https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle#:~:text=typical%20passenger%20vehicle%3F-,A%20typical%20passenger%20vehicle%20emits%20about%204.6%20metric%20tons%20of,8%2C887%20grams%20of%20CO2.
 
 ## External Opportunities That Exist: 
