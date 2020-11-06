@@ -28,7 +28,6 @@ The only impact environmentally from the car itself will be the battery. In a st
 
 The Green Machine Motor Company plans to first and foremost patent its revolutionary solar panel design. Once we have this new technology patented, our company will be leading in the distance to charge ratio, making it the most environmentally friendly car. 
 
-https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle#:~:text=typical%20passenger%20vehicle%3F-,A%20typical%20passenger%20vehicle%20emits%20about%204.6%20metric%20tons%20of,8%2C887%20grams%20of%20CO2.
 
 ## External Opportunities That Exist: 
 
