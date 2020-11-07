@@ -11,7 +11,7 @@ Henry Lao currently serves as the Project Manager and is the Lead of Ethics Poli
 
 
 <p align="center">
-  <img src="https://github.com/henrylao/green-machine/blob/master/business_plan/bioPics/henry_fmt.jpg) width="256" height="455">
+  <img src="https://github.com/henrylao/green-machine/blob/master/business_plan/bioPics/henry_fmt.jpg" width="256" height="455">
 </p>
 
 ## Megen Jen 
