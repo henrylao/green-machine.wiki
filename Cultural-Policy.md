@@ -27,11 +27,6 @@ Innovation gets our company to contribute to the support of the global economy a
 
 
 
-
-|AGILE|{insert company} immediately responds to a sign of effects in the environment by making plans on how to reduce incoming negative effects.|
-|COMMUNITY|{insert company} works as a community, using each members’ motivations to make the future of the planet brighter together.|
-|
-
 ## **Summary**
 #### DIVERSITY
 #### FLEXIBILITY
