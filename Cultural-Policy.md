@@ -26,6 +26,8 @@ Innovation gets our company to contribute to the support of the global economy a
 {insert company} works as a community, using each members’ motivations to make the future of the planet brighter together.
 
 
+|AGILE|{insert company} immediately responds to a sign of effects in the environment by making plans on how to reduce incoming negative effects.|
+|-------------|-------------------|
 
 ## **Summary**
 #### DIVERSITY
@@ -34,4 +36,3 @@ Innovation gets our company to contribute to the support of the global economy a
 #### AGILE
 #### COMMUNITY
 
-Read More [here](https://github.com/henrylao/green-machine/blob/master/cultural_policy/wikifmt/cultural_policy)
