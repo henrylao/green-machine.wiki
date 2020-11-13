@@ -34,4 +34,4 @@ Innovation gets our company to contribute to the support of the global economy a
 #### AGILE
 #### COMMUNITY
 
-Read More [here]()
+Read More [here](https://github.com/henrylao/green-machine/blob/master/cultural_policy/wikifmt/cultural_policy)
