@@ -16,21 +16,8 @@ We are excited by change and open to new opportunities. We learn from our mistak
 Innovation is at the heart of our company. We pride ourselves in being innovative to contribute to the global economy as well as the environment.
 We fear falling behind as a result of a lack of diversity in ideas and believe a homogenous environment does not promote 
 creativity; thus, we believe it is important to encourage diversity in the workplace to stimulate new -- diverse ideas. 
-In lieu of diversity, we believe it is important to allow for flexibility in the workplace -- to allow people to work where they thrive. In order to benefit from the strengths and experience of employees of different ages, we have extensive programs for flexible and mobile working.
-Having an array of employees 
-
-#### DIVERSITY
-Diversity is the engine of our success – today and in the future – because a diverse workforce is an important force for innovation.
-{insert company} relies on a diverse workforce to enhance the company’s performance capabilities and innovation and secure its competitiveness.
-#### FLEXIBILITY
-In order to benefit from the strengths and experience of employees of different ages, we have extensive programmes for flexible and mobile working.
-#### INNOVATIVE
-Innovation gets our company to contribute to the support of the global economy and the environment by constantly creating various ideas and plans.
-#### AGILE
-{insert company} immediately responds to a sign of effects in the environment by making plans on how to reduce incoming negative effects.
-#### COMMUNITY
-{insert company} works as a community, using each members’ motivations to make the future of the planet brighter together.
-
+Furthermore, we believe it is important to allow for flexibility in the workplace -- to allow people to work where they thrive. In order to benefit from the strengths and experience of employees of different ages, we have extensive programs for flexible and mobile working.
+We believe that by being diverse, we are able to move quickly to adapt to new environments.
 
 
 ## **Summary**
@@ -38,5 +25,5 @@ Innovation gets our company to contribute to the support of the global economy a
 #### FLEXIBILITY
 #### INNOVATIVE
 #### AGILE
-#### COMMUNITY
+
 
