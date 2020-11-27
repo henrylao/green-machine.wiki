@@ -30,6 +30,24 @@ The Green Machine Motor Company plans to first and foremost patent its revolutio
 
 
 ## External Opportunities That Exist: 
+Sun Power 
+* development and deployment of a solar energy plant 
+* the solar energy plant would be used for offsetting costs of electricity during manufacturing
+
+Google
+* promotion for google
+* entertainment system integration
+* audio system integration
+* car dial display application
+
+CommaAi
+* offer autonomous driving
+* to be competitive with other companies that offer autonomous driving features:
+argo ford
+autopilot tesla
+cruise general
+* help grow commaai dataset
+
 
 ## Strategy: need at least 3-5 OKRs 
 
