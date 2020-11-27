@@ -31,24 +31,8 @@ The Green Machine Motor Company plans to first and foremost patent its revolutio
 
 ## External Opportunities That Exist: 
 
-
-This includes working with providers to secure influential information and distribution and capitalizing on the ownership of a fast network in the company. There will also be growing market demands with more products with several options which could minimize weaknesses and dissatisfaction from the consumers. 
-
 ## Strategy: need at least 3-5 OKRs 
 
-Objectives: 
-* To increase recognition for the common good.
-* To contribute to innovation for the environmental industry with features for each product designed.
-* To prove that our innovation could help the planet earth's environment and reduce pollution and the effects of climate change.
-* To contribute to the well-being and physical lives of people using the special features of the innovated products.
-
-
-Key results: 
-* Interview 30 customers per month and get feedback.
-* Invite 40 customers to experiment with innovation.
-* Plan out 10 experimentation methods.
-* Plan out at least 5 innovation designs.
-* Receive 25 reviews from customers after experimentation.
 
 
 
