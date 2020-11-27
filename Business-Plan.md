@@ -43,9 +43,9 @@ Google
 CommaAi
 * offer autonomous driving
 * to be competitive with other companies that offer autonomous driving features:
-** argo ford
-** autopilot tesla
-cruise general
+> argo ford
+> autopilot tesla
+> cruise general
 * help grow commaai dataset
 
 
