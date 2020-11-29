@@ -1,7 +1,7 @@
 # **Core Values**
 
 ## Safe Work Environment: 
-Here at The Green Machine Motors Company, we strive to create a work environment that is safe and welcoming. We value our employees and make that known. Our workers' health is our top priority, and we realize that they are our biggest asset to the company. Any form of sexual harassment will be swiftly corrected. Our employees are required to go through harassment training upon hire. 
+Here at The Green Machine Company, we strive to create a work environment that is safe and welcoming. We value our employees and make that known. Our workers' health is our top priority, and we realize that they are our biggest asset to the company. Any form of sexual harassment will be swiftly corrected. Our employees are required to go through harassment training upon hire. 
 
 
 ## Equality: 
