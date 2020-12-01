@@ -54,7 +54,7 @@ The Green Machine Motor Company plans to first and foremost patent its revolutio
 ## Implement Agile project management across engineering organisation
 * All the projects within engineering department are fully agile before end of quarter
 * External agile coaches are hired, 1 coach for every 2.5 projects
-* Tweaks, deployment parameters for agile are agreed upon, documen	ted with all project managers & COO
+* Tweaks, deployment parameters for agile are agreed upon, documented with all project managers & COO
 
 ## Create a high performing engineering team:
 * Hire 10 new engineers by the end of Q2 2021
