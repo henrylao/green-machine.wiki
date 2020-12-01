@@ -1,5 +1,5 @@
 # Green Machine
-*#Readytogoanytimeanywhere*
+## Slogan: *#Readytogoanytimeanywhere*
 
 # Long Term Vision Statement:
 
