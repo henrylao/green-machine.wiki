@@ -1,5 +1,3 @@
-# Green Machine
-
 # Long Term Vision Statement:
 
 ## Goals
