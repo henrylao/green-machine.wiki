@@ -11,21 +11,25 @@ The Green Machine Company is an equal opportunity employer. We pride ourselves o
 
 
 <b>Eco-Friendly:</b>
+
 As a green company with a mission to help the environment, we take our recycling seriously. Our employees are required to recycle all their recyclable materials. We are trying to impact the environment positively, and carelessness for recycling does not uphold this standard. 
 
 
 <b>Hands-on Approach:</b>
+
 We are a company that depends on learning from its mistakes. All departments work directly with each other to learn from past mistakes to create a safer, more efficient work environment. 
 
 # **Board Members**
 
 
 <b>Billy Parish</b>
+
 He is the CEO of Mosaic, which is a crowdfunding platform for solar energy. He worked on clean energy for years after creating the Energy Action Coalition and was referred to as a Climate Hero.
 Since the Mosaic company has gathered a majority of public mentions by the press in recent years, I would like to choose the CEO of the solar energy company. His company has planned to install solar panels onto many roofs of houses. He also mentioned to the press that his company offers solar projects as investment opportunities.
 
 
 <b>Miles Barr</b>
+
 Barr is the creator of Ubiquitous Energy, which developed ClearView Power technology and allowing the backs of electronic devices and windows to act as solar panels.
 We would like to choose Barr for the board since his Ubiquitous Energy product could inspire our solar panel car to transform the back of the car into a solar panel, as well as its windows. It is starting to become an option to have several other surfaces than roofs to generate solar power.
 
@@ -36,6 +40,7 @@ Since Mr. Chu actually had the leadership of the laboratory, it was a center of 
 
 
 <b>Eder Holguin</b>
+
 Eder Holguin is a master in social media marketing allowing companies to create a bigger spotlight for themselves creating more exposure. He has founded many companies using his sales tactics to create more interest in his company. Holguin’s latest Company is Live Vote. He consistently finds issues in today's world and motivates a change with the power of technology. We believe that his social media tactics will be invaluable to our company as the world is furthering its use of technology. We strive to be at the forefront of the latest marketing techniques. 
 
 
