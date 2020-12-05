@@ -14,7 +14,7 @@ The Green Machine Company is an equal opportunity employer. We pride ourselves o
 As a green company with a mission to help the environment, we take our recycling seriously. Our employees are required to recycle all their recyclable materials. We are trying to impact the environment positively, and carelessness for recycling does not uphold this standard. 
 
 
-## Hands-on Approach:
+<b>Hands-on Approach:</b>
 We are a company that depends on learning from its mistakes. All departments work directly with each other to learn from past mistakes to create a safer, more efficient work environment. 
 
 # **Board Members**
